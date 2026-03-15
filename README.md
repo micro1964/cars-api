@@ -1,0 +1,10 @@
+<h1>Car API</h1>
+<h2>Usage: </h2>
+<p>switch to each branch i.e stage### to view developemnt done at each stage</p>
+<h2>Stage 1</h2>
+<ul>
+<li>Create project folder</li>
+<li>Initialise Node Project: npm init -y</li>
+<li>Install all project packages:</li>
+</ul>
+<p>npm install express mongoose dotenv jsonwebtoken bcryptjs joi express-rate-limit winston swagger-ui-express swagger-jsdoc express-session cors helmet</p>
