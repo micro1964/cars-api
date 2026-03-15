@@ -8,3 +8,8 @@
 <li>Install all project packages:</li>
 </ul>
 <p>npm install express mongoose dotenv jsonwebtoken bcryptjs joi express-rate-limit winston swagger-ui-express swagger-jsdoc express-session cors helmet</p>
+<h2>Stage 2</h2>
+<ul>
+<li>Set project to use ESM:</li>
+</ul>
+<p>Update "type" from "commonjs" to "module"</p>
