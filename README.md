@@ -12,4 +12,6 @@
 <ul>
 <li>Set project to use ESM:</li>
 </ul>
-<p>Update "type" from "commonjs" to "module"</p>
+<li>In package.json, update "type" from "commonjs" to "module"</li>
+<li>In package.json, Update "scripts" for test, dev and build start up mode</li>
+<li>Create folder structure</li>
