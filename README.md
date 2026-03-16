@@ -22,3 +22,7 @@
 <ul><li>Created server.js</li></ul>
 <h2>Stage 6</h2>
 <ul><li>Created config/db.js & added .env</li></ul>
+<h2>Stage 7</h2>
+<ul>
+<li>Created config/logger.js & logs/app.log</li>
+</ul>
