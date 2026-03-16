@@ -32,5 +32,7 @@
 </ul>
 <h2>Stage 9</h2>
 <ul><li>Created middleware/rateLimiter.js</li></ul>
-<h2>Stage 10/h2>
+<h2>Stage 10</h2>
 <ul><li>Created middleware/errorHandler.js</li></ul>
+<h2>Stage 11</h2>
+<ul><li>Created models/User.js</li></ul>
