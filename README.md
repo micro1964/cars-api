@@ -36,3 +36,5 @@
 <ul><li>Created middleware/errorHandler.js</li></ul>
 <h2>Stage 11</h2>
 <ul><li>Created models/User.js</li></ul>
+<h2>Stage 12</h2>
+<ul><li>Created models/Car.js</li></ul>
