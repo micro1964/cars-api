@@ -30,3 +30,5 @@
 <ul>
 <li>Created middleware/requestLogger.js</li>
 </ul>
+<h2>Stage 9</h2>
+<ul><li>Created middleware/rateLimiter.js</li></ul>
