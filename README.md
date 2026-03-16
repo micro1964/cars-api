@@ -20,3 +20,5 @@
 <ul><li>Created app.js</li></ul>
 <h2>Stage 5</h2>
 <ul><li>Created server.js</li></ul>
+<h2>Stage 6</h2>
+<ul><li>Created config/db.js & added .env</li></ul>
