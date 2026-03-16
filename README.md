@@ -26,3 +26,7 @@
 <ul>
 <li>Created config/logger.js & logs/app.log</li>
 </ul>
+<h2>Stage 8</h2>
+<ul>
+<li>Created middleware/requestLogger.js</li>
+</ul>
