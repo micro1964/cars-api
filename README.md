@@ -8,10 +8,15 @@
 <li>Install all project packages:</li>
 </ul>
 <p>npm install express mongoose dotenv jsonwebtoken bcryptjs joi express-rate-limit winston swagger-ui-express swagger-jsdoc express-session cors helmet</p>
-<h2>Stage 2</h2>
+<h2>Stage 2-3</h2>
 <ul>
 <li>Set project to use ESM:</li>
 </ul>
 <li>In package.json, update "type" from "commonjs" to "module"</li>
 <li>In package.json, Update "scripts" for test, dev and build start up mode</li>
-<li>Create folder structure</li>
+<li>Created folder structure</li>
+</ul>
+<h2>Stage 4</h2>
+<ul><li>Created app.js</li></ul>
+<h2>Stage 5</h2>
+<ul><li>Created server.js</li></ul>
