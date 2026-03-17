@@ -50,3 +50,5 @@
 <ul><li>Created middleware/authMiddleware.js</li></ul>
 <h2>Stage 18</h2>
 <ul><li>Created middleware/validate.js</li></ul>
+<h2>Stage 19</h2>
+<ul><li>Created routes/authRoutes.js</li></ul>
