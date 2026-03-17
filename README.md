@@ -65,3 +65,17 @@
 <li>GET /api/cars</li>
 <li>POST /api/cars</li>
 </ul>
+<h2>Stage 0: Running Tests</h2>
+<ul>
+<li>Ensure package.json is set to handle ESM</li>
+<li>Ensure both app.js & server.js are reading .env</li>
+<li>Register & login as user to get JWT token</li>
+<li>Use JWT token for all post requests</li>
+<li>Kick off tests: "npm test"</li>
+</ul>
+<h2>Prepare for Vercel Migration</h2>
+<ul>
+<li>Merge stage0 into main</li>
+<li>Push the commited to GitHub</li>
+<li>Connect Vercel Project to the GitHub Repository</li>
+</ul>
