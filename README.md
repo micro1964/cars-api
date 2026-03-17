@@ -54,3 +54,5 @@
 <ul><li>Created routes/authRoutes.js</li></ul>
 <h2>Stage 20</h2>
 <ul><li>Created routes/carRoutes.js</li></ul>
+<h2>Stage 21</h2>
+<ul><li>Created config/swagger.js</li></ul>
