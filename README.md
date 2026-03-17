@@ -42,3 +42,5 @@
 <ul><li>Created services/userService.js</li></ul>
 <h2>Stage 14</h2>
 <ul><li>Created services/carService.js</li></ul>
+<h2>Stage 15</h2>
+<ul><li>Created controllers/authController.js</li></ul>
