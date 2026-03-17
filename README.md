@@ -46,3 +46,5 @@
 <ul><li>Created controllers/authController.js</li></ul>
 <h2>Stage 16</h2>
 <ul><li>Created controllers/carController.js</li></ul>
+<h2>Stage 17</h2>
+<ul><li>Created middleware/authMiddleware.js</li></ul>
