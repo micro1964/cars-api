@@ -2,13 +2,17 @@ import express from "express"
 import cors from "cors"
 import helmet from "helmet"
 import session from "express-session"
+import dotenv from "dotenv"
 
-import carRoutes from "./routes/v1/carRoutes.js"
-import authRoutes from "./routes/v1/authRoutes.js"
+import carRoutes from "./routes/carRoutes.js"
+import authRoutes from "./routes/authRoutes.js"
 
 import requestLogger from "./middleware/requestLogger.js"
 import errorHandler from "./middleware/errorHandler.js"
 import rateLimiter from "./middleware/rateLimiter.js"
+
+
+dotenv.config()
 
 const app = express()
 
@@ -25,8 +29,8 @@ saveUninitialized:false
 app.use(requestLogger)
 app.use(rateLimiter)
 
-app.use("/api/v1/cars", carRoutes)
-app.use("/api/v1/auth", authRoutes)
+app.use("/api/cars", carRoutes)
+app.use("/api/auth", authRoutes)
 
 app.use(errorHandler)
 

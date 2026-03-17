@@ -1,6 +1,6 @@
 import express from "express"
-import * as carController from "../../controllers/carController.js"
-import authMiddleware from "../../middleware/authMiddleware.js"
+import * as carController from "../controllers/carController.js"
+import authMiddleware from "../middleware/authMiddleware.js"
 
 const router = express.Router()
 

@@ -9,7 +9,7 @@ it("register user",async()=>{
 const res = await request(BASE_URL)
 .post("/auth/register")
 .send({
-email:"test@test.com",
+email:`test${Date.now()}@test.com`,
 password:"password123"
 })
 
