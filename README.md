@@ -8,6 +8,75 @@
 <li>Install all project packages:</li>
 </ul>
 <p>npm install express mongoose dotenv jsonwebtoken bcryptjs joi express-rate-limit winston swagger-ui-express swagger-jsdoc express-session cors helmet</p>
+
+
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 50%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #939191;
+}
+</style>
+
+
+<h2>Dependencies & their  Purpose</h2>
+
+<table>
+  <tr>
+    <th>Package</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td>express</td>
+    <td>Http API Framework</td>
+  </tr>
+  <tr>
+    <td>mongoose</td>
+    <td>MongoDB object modelling</td>
+  </tr>
+  <tr>
+    <td>dotenv</td>
+    <td>environment variable management</td>
+  </tr>
+  <tr>
+    <td>jsonwebtoken</td>
+    <td>authentication tokens</td>
+  </tr>
+  <tr>
+    <td>bcryptjs</td>
+    <td>password hashing</td>
+  </tr>
+  <tr>
+    <td>joi</td>
+    <td>request validation</td>
+  </tr>
+  <tr>
+    <td>swagger-ui-express</td>
+    <td>API documentation</td>
+  </tr>
+  <tr>
+    <td>express-rate-limit</td>
+    <td>abuse protection</td>
+  </tr>
+  <tr>
+    <td>winston</td>
+    <td>logging</td>
+  </tr>
+  <tr>
+    <td>jest</td>
+    <td>testing framework</td>
+  </tr>
+</table>
 <h2>Stage 2-3</h2>
 <ul>
 <li>Set project to use ESM:</li>
