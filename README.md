@@ -58,3 +58,10 @@
 <ul><li>Created config/swagger.js</li></ul>
 <h2>Stage 22</h2>
 <ul><li>Created tests/auth.test.js</li></ul>
+<h2>Final APIs</h2>
+<ul>
+<li>POST /api/auth/register</li>
+<li>POST /api/auth/login</li>
+<li>GET /api/cars</li>
+<li>POST /api/cars</li>
+</ul>
